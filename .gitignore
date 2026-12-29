@@ -1,0 +1,11 @@
+data/*
+!data/README.md
+!data/topic_labels.csv
+!data/sentiment_scores.csv
+*.csv
+*.gexf
+*.gephi
+.ipynb_checkpoints/
+.idea/
+__pycache__/
+.env

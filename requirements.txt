@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+networkx
+bertopic
+hdbscan
+umap-learn
+scipy
+scikit-learn
+statsmodels
+transformers
+torch
+jupyter
