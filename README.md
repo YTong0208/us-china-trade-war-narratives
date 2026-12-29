@@ -59,5 +59,5 @@ Place the dataset in `data/` and run the notebooks in numerical order.
 
 ## Author
 
-** Ye Tong** – MSc Data Analytics for Business and Society, Ca' Foscari University of Venice
+Ye Tong – MSc Data Analytics for Business and Society, Ca' Foscari University of Venice
 `yetong0208@icloud.com`
