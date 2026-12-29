@@ -4,18 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="171790c1-f182-4d52-bba7-7d0d5ccfe545" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/us-china-trade-war-narratives.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-    </list>
+    <list default="true" id="171790c1-f182-4d52-bba7-7d0d5ccfe545" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -26,23 +15,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000144164143241" />
-      <entry key="MS500" value="1.1705184793599193" />
-      <entry key="S2" value="1.6426031687346865" />
-      <entry key="S5" value="1.8378709730358973" />
-      <entry key="S10" value="1.9153529227120112" />
-      <entry key="S30" value="1.9720919326057018" />
-      <entry key="S60" value="2.06792810009138" />
-      <entry key="M2" value="2.695893215046085" />
-      <entry key="M5" value="4.541796570470856" />
-      <entry key="M10" value="5.905879918665405" />
-      <entry key="M15" value="6.506861952044074" />
-      <entry key="M30" value="7.2001684026519746" />
-      <entry key="H1" value="7.5857993597072335" />
-      <entry key="H2" value="7.789199598331772" />
-      <entry key="H4" value="7.893658161014984" />
-      <entry key="D1" value="7.982144142312093" />
-      <entry key="W1" value="7.997445906323697" />
+      <entry key="MS100" value="1.0026131547602497" />
+      <entry key="MS500" value="1.3345292656448486" />
+      <entry key="S2" value="3.002218657666106" />
+      <entry key="S5" value="5.358453858915916" />
+      <entry key="S10" value="7.910117218506396" />
+      <entry key="S30" value="23.475993066874313" />
+      <entry key="S60" value="41.47529935216986" />
+      <entry key="M2" value="58.08569428487633" />
+      <entry key="M5" value="72.44482056677248" />
+      <entry key="M10" value="79.18003835536345" />
+      <entry key="M15" value="82.25392474762896" />
+      <entry key="M30" value="86.27852566481782" />
+      <entry key="H1" value="88.8605685703185" />
+      <entry key="H2" value="90.34988435926279" />
+      <entry key="H4" value="91.15331408593237" />
+      <entry key="D1" value="91.85574227538763" />
+      <entry key="W1" value="91.97931288309512" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -64,23 +53,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9203175786256628" />
-      <entry key="MS500" value="1.1505113338250108" />
-      <entry key="S2" value="1.635120950822106" />
-      <entry key="S5" value="1.8344683092867293" />
-      <entry key="S10" value="1.9135702750648707" />
-      <entry key="S30" value="1.971477742230856" />
-      <entry key="S60" value="2.067599303910459" />
-      <entry key="M2" value="2.695653868891917" />
-      <entry key="M5" value="4.541611561392928" />
-      <entry key="M10" value="5.9057542456824175" />
-      <entry key="M15" value="6.506768408452706" />
-      <entry key="M30" value="7.2001159943898605" />
-      <entry key="H1" value="7.5857715868120446" />
-      <entry key="H2" value="7.789185298003657" />
-      <entry key="H4" value="7.893650904553771" />
-      <entry key="D1" value="7.982142917892872" />
-      <entry key="W1" value="7.997445731035858" />
+      <entry key="MS100" value="0.0807723195837457" />
+      <entry key="MS500" value="0.6821609330715953" />
+      <entry key="S2" value="2.600680161616857" />
+      <entry key="S5" value="5.149809671815382" />
+      <entry key="S10" value="7.794293678090618" />
+      <entry key="S30" value="23.430156900080128" />
+      <entry key="S60" value="41.448787366076886" />
+      <entry key="M2" value="58.0707316008142" />
+      <entry key="M5" value="72.43823062693852" />
+      <entry key="M10" value="79.17659933849758" />
+      <entry key="M15" value="82.25158774084593" />
+      <entry key="M30" value="86.2773278568484" />
+      <entry key="H1" value="88.8599601865576" />
+      <entry key="H2" value="90.34957742096434" />
+      <entry key="H4" value="91.15315987425845" />
+      <entry key="D1" value="91.85571646508903" />
+      <entry key="W1" value="91.97930919318458" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -92,25 +81,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/yeton/PycharmProjects/us-china-trade-war-narratives&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/yeton/PycharmProjects/us-china-trade-war-narratives",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
